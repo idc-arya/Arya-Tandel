@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="arya-github-banner-under-1mb.png" width="100%" alt="Arya's GitHub Banner">
-</p>
-
-
-
 # Hi, I'm Arya
 
 ### Computer Science Student | Aspiring Software Developer
