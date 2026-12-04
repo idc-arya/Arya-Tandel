@@ -1,46 +1,9 @@
-# Hi, I'm Arya
+# 💫 About Me:
+ I am an engineering student
 
-### Computer Science Student | Aspiring Software Developer
 
-I'm a Computer Science student interested in building software, exploring Artificial Intelligence, and understanding how technology can solve real-world problems.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/desires/) 
 
-I enjoy learning by building projects, experimenting with new technologies, and continuously improving my programming skills.
-
----
-
-### About Me
-
-- Currently learning and exploring Software Development
-- Interested in Artificial Intelligence and Machine Learning
-- Building practical projects to strengthen my programming fundamentals
-- Focused on problem-solving and continuous learning
-
-### Areas of Interest
-
-- Software Development
-- Artificial Intelligence
-- Machine Learning
-- Python Programming
-- Data Science
-
-### Technologies
-
-**Currently Learning & Exploring**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=yellow)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### Featured Projects
-
-*Projects will be added here as I build and improve them.*
-
-### Currently Working On
-
-Strengthening my programming fundamentals and developing practical software projects.
-
----
-
-*Learning continuously. Building consistently.*
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
